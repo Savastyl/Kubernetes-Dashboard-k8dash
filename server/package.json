@@ -13,7 +13,7 @@
     "@kubernetes/client-node": "^0.8.2",
     "cors": "^2.8.5",
     "express": "^4.17.1",
-    "http-proxy-middleware": "^0.19.1",
+    "http-proxy-middleware": "^3.0.7",
     "openid-client": "^2.5.0",
     "request": "^2.88.0",
     "request-promise-native": "^1.0.7",
